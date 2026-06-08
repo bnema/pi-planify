@@ -1,13 +1,13 @@
 {
   "name": "pi-planify",
   "version": "0.0.0",
-  "description": "Pi package for reliable scheduled delivery of deferred messages into Pi sessions.",
+  "description": "Schedule future messages back into Pi sessions.",
   "license": "MIT",
   "author": "bnema",
   "type": "module",
   "keywords": [
-    "pi-package",
     "pi",
+    "pi-extension",
     "scheduler",
     "reminders"
   ],
